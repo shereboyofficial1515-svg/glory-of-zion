@@ -1,0 +1,1248 @@
+<!--==== NOTE! THEY ARE SOME CONTENT THAT WILL NEED TO BE REPLACE WHEN I FINALLY GET THE RIGHT 
+    INFORMATION TO DO SO. AND THE PAGES ARE: SERMONS-VIDEO, SERMONS-AUDIO, SERMONS-NOTES.
+    AND ALSO THE LEADERSHIP PAGES HAVE SAME CONTENT FOR NOW AND WILL BE REPLACED LATER. THERE 
+    ARE DUPLICATES CONTENT ALSO IN ABOUT US PAGES, MISSION & VISION, HISTORY NEED SOME FIXES ALSO =======-->
+
+<!DOCTYPE html>
+<html lang="en" data-theme="Dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Glory of Zion Church Justice Arena</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Open+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="glory-of-zion.png" alt="logo">
+        </div>
+        <nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="menu" id="menu">
+                <ul class="nav-link">
+                    <li> <a href="#home"> HOME</a> </li>
+                    <!--=======================================
+        ABOUT US DROPDOWN MENU ============================
+        -->
+                    <li class="dropdown"> <a href="#about"> ABOUT <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-link">
+                            <li><a href="#history" onclick="showPage('history', this)"> <i
+                                        class="fas fa-clock-rotate-left"></i> History</a></li>
+                            <li><a href="#mission" class="active" onclick="showPage('mission', this)"> <i
+                                        class="fas fa-bullseye"></i>
+                                    Mission & Vision</a></li>
+                            <li><a href="#pastor-bio" onclick="showPage('pastor-bio', this)"> <i
+                                        class="fas fa-user-tie"></i> Pastor Bio</a></li>
+                            <li><a href="#leadership" onclick="showPage('leadership', this)"> <i
+                                        class="fas fa-people-group"></i> Leadership</a></li>
+                        </ul>
+                    </li>
+
+                    <li> <a href="#events"> EVENTS</a> </li>
+                    <!-----------------------------------------------
+            SERMON DROPDOWN MENU ============================
+            -->
+                    <li class="dropdown"> <a href="#sermon"> SERMON <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-link">
+                            <li><a href="#videos"> <i class="fas fa-video"></i> Videos Sermons</a></li>
+                            <li><a href="#audio"> <i class="fas fa-volume-high"></i> Audio Messages</a></li>
+                            <li><a href="#book"> <i class="fas fa-file-pdf"></i> Bible Study Note</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#donations"> DONATIONS</a> </li>
+                    <!--==============================================
+        MEMBERSHIP DROPDOWN MENU ============================
+        -->
+                    <li class="dropdown"> <a href="#membership"> MEMBERSHIP <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-link">
+                            <li><a href="#media"> <i class="fas fa-camera"></i> Media Team</a></li>
+                            <li><a href="#youth"> <i class="fas fa-users"></i> Youth Group</a></li>
+                            <li><a href="#cherubim"> <i class="fas fa-dove"></i> Cherubim Group</a></li>
+                            <li><a href="#martha"> <i class="fas fa-hands-helping"></i> Martha Group</a></li>
+                            <li><a href="#mary"> <i class="fas fa-user"></i> Mary Group</a></li>
+                            <li><a href="#rabbis"> <i class="fas fa-bible"></i> Rabbis Group</a></li>
+                            <li><a href="#apostle"> <i class="fas fa-cross"></i> Apostle Group</a></li>
+                            <li><a href="#aladura"> <i class="fas fa-praying-hands"></i> Aladura Group</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li> <a href="#live"> LIVE</a> </li>
+                    <li> <a href="#contact"> CONTACT </a> </li>
+                </ul>
+            </div>
+        </nav>
+        <button class="toggle-btn" id="toggle"><i class="fas fa-sun"></i></button>
+    </header>
+    <section class="hero-section" id="home">
+        <div class="overlay-hero"></div>
+        <div class="hero-content">
+            <!-----------------------------
+    HERO SECTION PAGE  ==========
+    -------------------------------->
+            <h2>Welcome To Glory Of Zion Church Justice Arena National/Wide!</h2>
+            <p> Join us for a life-changing worship experience and encounter the presence of god like never before. </p>
+            <!-----------------------------
+    SERVICE TIMES  ==========
+    -------------------------------->
+            <div class="service-times"> <span> <i class="fas fa-clock"></i> Sunday Worship: 8:00 AM</span>
+                <span> <i class="fas fa-clock"></i> Wednesday Service & Fasting: 9:00
+                    AM</span> <span> <i class="fas fa-clock"></i> Morning Service: 5:00 AM - 7:00 AM</span>
+            </div>
+            <!--=========== C.T.A SECTION ==========-->
+            <div class="hero-buttons">
+                <button class="hero-cta"><i class="fas fa-play-circle"></i> WORSHIP WITH US</button>
+                <button class="hero-cta"> <i class="fas fa-broadcast-tower"></i> WATCH LIVE</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+    <!--============= MAIN CONTENT =========-->
+    <main>
+        <!--======= ABOUT US ALL THE DROPDOWN MENUS ==========-->
+        <div class="about-link">
+            <button type="button" onclick="showPage('mission', this)" class="active"> Mission &amp; Vision</button>
+            <button onclick="showPage('history', this)" type="button"> History </button>
+            <button onclick="showPage('pastor-bio', this)" type="button"> Pastor Bio</button>
+            <button onclick="showPage('leadership', this)" type="button"> Leadership </button>
+        </div>
+        <!--====== ABOUT US SECTION ======-->
+
+        <section class="about-section" id="about">
+            <p class="subtitle">KNOW ABOUT US</p>
+            <h2>ABOUT US</h2>
+            <span class="line-border"></span>
+            <h3 class="about-heading"> <strong style="color: var(--accent);">Glory Of Zion Church Justice Arena
+                </strong>
+                is a vibrant and dynamic Christian community.</h3>
+
+            <!--====== MISSION & VISION SECTION ======-->
+            <section class="mypage active" id="mission">
+                <h2>MISSION</h2>
+                <span class="line-border"></span>
+                <div class="about-section-grid">
+                    <div class="about-content">
+                        <p>Our mission at Glory Of Zion Church Justice Arena is to glorify God by making disciples of
+                            Jesus
+                            Christ
+                            and transforming lives through the power of the Holy Spirit. We are committed to sharing the
+                            gospel,
+                            nurturing spiritual growth, and serving our community with love and compassion. We strive to
+                            create
+                            a
+                            welcoming and inclusive environment where individuals can encounter the love of God, develop
+                            meaningful
+                            relationships, and discover their purpose in Christ. Through worship, teaching, fellowship,
+                            and
+                            outreach, we aim to impact our community and the world with the message of hope and
+                            salvation
+                            found
+                            in
+                            Jesus Christ. Our mission is to be a beacon of light and a source of encouragement for all
+                            who
+                            seek
+                            to
+                            grow in their faith and make a positive difference in the lives of those
+                            around them.</p>
+                        <!--====== VISION STATEMENT ====-->
+                        <h2 style="margin-top: 10px;">VISION</h2>
+                        <span class="line-border"></span>
+                        <p>Our vision at Glory Of Zion Church Justice Arena is to be a thriving and impactful Christian
+                            community
+                            that reflects the love and grace of Jesus Christ. We envision a church where individuals
+                            from
+                            all
+                            backgrounds can come together to worship, grow in faith, and serve others. We aspire to be a
+                            place
+                            of
+                            spiritual transformation, where lives are changed, and people are empowered to live out
+                            their
+                            faith
+                            in
+                            practical ways. Our vision is to see our church become a beacon of hope and a source of
+                            encouragement
+                            for our community and beyond, as we share the message of salvation and make a positive
+                            impact on
+                            the
+                            world around us.</p>
+                    </div>
+                    <!-- ======== MISSION & VISION IMAGE ============-->
+                    <div class="about-image-container">
+                        <img src="54186.png" alt="About Us Image">
+                        <div class="overlay-abt-img"></div>
+                    </div>
+                </div>
+            </section>
+            <!-- ========= HISTORY SECTION ==========-->
+            <section class="mypage" id="history">
+                <h2>HISTORY</h2>
+                <span class="line-border"></span>
+                <div class="about-section-grid">
+                    <div class="about-content">
+                        <p>Glory Of Zion Church Justice Arena was founded in 1999 by Pastor John Doe, who felt a calling
+                            to
+                            establish a church that would serve as a beacon of hope and transformation in the community.
+                            Starting with a small group of believers, the church quickly grew as more people were drawn
+                            to
+                            the
+                            message of love and salvation. Over the years, Glory Of Zion Church Justice Arena has
+                            expanded
+                            its
+                            ministries and outreach programs, reaching out to those in need and making a positive impact
+                            on
+                            the
+                            lives of many. Today, the church continues to thrive under the leadership of Pastor John
+                            Doe,
+                            with
+                            a vibrant congregation and a commitment to spreading the gospel and serving others.</p>
+                    </div>
+                    <!-- ======== HISTORY IMAGE ============-->
+                    <div class="about-image-container">
+                        <img src="54450.png" alt="About Us Image">
+                        <div class="overlay-abt-img"></div>
+                        <div class="about-image-text">
+                            <h3>1999</h3>
+                            <p> Founded</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!--PASTOR BIO-->
+            <section class="mypage" id="pastor-bio">
+                <h2>PASTOR BIO</h2>
+                <span class="line-border"></span>
+                <div class="about-section-grid">
+                    <div class="about-content">
+                        <p>Pastor John Doe is the founder and current leader of Glory Of Zion Church Justice Arena. With
+                            a
+                            deep passion for sharing the gospel and serving others, Pastor Doe has dedicated his life to
+                            leading the church in its mission to impact the community and beyond.</p>
+                    </div>
+                    <div class="about-image-container">
+                        <img src="54450.png" alt="About Us Image">
+                        <div class="overlay-abt-img"></div>
+                    </div>
+                </div>
+            </section>
+            <!--====== OUR LEADERSHIP SECTION ======-->
+            <section class="mypage" id="leadership">
+                <h2>OUR LEADERSHIP</h2>
+                <span class="line-border"></span>
+                <!--======= CHAIRMAN PAGE DISPLAY =======-->
+                <div class="leadership-page-grid">
+                    <div class="leadership-page">
+                        <div class="leader-img">
+                            <img src="828863.jpg" alt="Chairman">
+                        </div>
+                        <div class="leader-content">
+                            <span class="leader-name">FRANCIS ESHEBIMINO</span>
+                            <span class="leader-title"> Snr Apostle</span>
+                            <p>a dedicated man of god and has been serving with us since the foundation of the church.
+                            </p>
+                        </div>
+                    </div>
+                    <!--========= SECRETARY PAGE DISPLAY ======-->
+                    <div class="leadership-page">
+                        <div class="leader-img">
+                            <img src="828863.jpg" alt="Chairman">
+                        </div>
+                        <div class="leader-content">
+                            <span class="leader-name">FRANCIS ESHEBIMINO</span>
+                            <span class="leader-title"> Snr Apostle</span>
+                            <p>a dedicated man of god and has been serving with us since the foundation of the church.
+                            </p>
+                        </div>
+                    </div>
+                    <!--====== CHORISTER-HEAD PAGE DISPLAY ========-->
+                    <div class="leadership-page">
+                        <div class="leader-img">
+                            <img src="828863.jpg" alt="Chairman">
+                        </div>
+                        <div class="leader-content">
+                            <span class="leader-name">FRANCIS ESHEBIMINO</span>
+                            <span class="leader-title"> Snr Apostle</span>
+                            <p>a dedicated man of god and has been serving with us since the foundation of the church.
+                            </p>
+                        </div>
+                    </div>
+                    <!--===== PRINCIPAL OF SCHOOL OF THOUGHT=====-->
+                    <div class="leadership-page">
+                        <div class="leader-img">
+                            <img src="828863.jpg" alt="Chairman">
+                        </div>
+                        <div class="leader-content">
+                            <span class="leader-name">FRANCIS ESHEBIMINO</span>
+                            <span class="leader-title"> Snr Apostle</span>
+                            <p>a dedicated man of god and has been serving with us since the foundation of the church.
+                            </p>
+                        </div>
+                    </div>
+                    <!--========= SNR BARRISTER PAGE DISPLAY-->
+                    <div class="leadership-page">
+                        <div class="leader-img">
+                            <img src="828863.jpg" alt="Chairman">
+                        </div>
+                        <div class="leader-content">
+                            <span class="leader-name">FRANCIS ESHEBIMINO</span>
+                            <span class="leader-title"> Snr Apostle</span>
+                            <p>a dedicated man of god and has been serving with us since the foundation of the church.
+                            </p>
+                        </div>
+                    </div>
+                    <!--======== CAPTAIN PAGE DISPLAY =========-->
+                    <div class="leadership-page">
+                        <div class="leader-img">
+                            <img src="828863.jpg" alt="Chairman">
+                        </div>
+                        <div class="leader-content">
+                            <span class="leader-name">FRANCIS ESHEBIMINO</span>
+                            <span class="leader-title"> Snr Apostle</span>
+                            <p>a dedicated man of god and has been serving with us since the foundation of the church.
+                            </p>
+                        </div>
+                    </div>
+                    <!--========= YOUTH PRESIDENT PAGE DISPLAY ======-->
+                    <div class="leadership-page">
+                        <div class="leader-img">
+                            <img src="828863.jpg" alt="Chairman">
+                        </div>
+                        <div class="leader-content">
+                            <span class="leader-name">FRANCIS ESHEBIMINO</span>
+                            <span class="leader-title"> Snr Apostle</span>
+                            <p>a dedicated man of god and has been serving with us since the foundation of the church.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!--========= SERMON QUICK BUTTON ========-->
+        <div class="sermon-link">
+            <button type="button" onclick="showPage('videos', this)" class="active"> <i class="fas fa-video"></i>
+                Video</button>
+            <button type="button" onclick="showPage('audio',this)"> <i class="fas fa-volume-up"></i> Audio</button>
+            <button type="button" onclick="showPage('book', this)"> <i class="fas fa-file-alt"></i> Note</button>
+        </div>
+        <!--================ SERMON SECTION ======================-->
+        <section class="sermon-section" id="sermon">
+            <p class="subtitle">WORD &AMP; TEACHING</p>
+            <h2>SERMONS &AMP; MESSAGE</h2>
+            <span class="line-border"></span>
+            <div class="sermon-content">
+                <p>At Glory Of Zion Church Justice Arena, we believe in the power of God's Word to transform lives. Our
+                    sermons are designed to inspire, challenge, and encourage our congregation to grow in their faith
+                    and
+                    live out their Christian walk. Each week, our pastor delivers a message rooted in biblical truth,
+                    offering practical insights and applications for everyday life. Whether you are seeking spiritual
+                    growth, encouragement, or guidance, our sermons are crafted to meet you where you are and help you
+                    deepen your relationship with God.</p>
+            </div>
+            <div class="sermon-search-bar">
+                <input type="search" id="search" name="search" placeholder="Search sermons by title...">
+                <i class="fas fa-search"></i>
+            </div>
+            <!--======== SERMON VIDEOS ==========-->
+            <!--====== NO 1 ======-->
+            <section class="mypage active" id="videos">
+                <div class="sermon-video-grid">
+                    <div class="sermon-item">
+                        <div class="sermon-image">
+                            <i class="fas fa-play"></i>
+                        </div>
+                        <div class="date-time">
+                            <p> <i class="fas fa-calendar"></i> Oct 15, 2023</p> /
+                            <p> <i class="fas fa-clock"></i> 30:22 min</p>
+                        </div>
+                        <div class="sermon-title">
+                            <h3>Finding Hope in Difficult Times</h3>
+                            <p>Discover how to find hope and strength in the midst of life's challenges through the
+                                power of
+                                faith.</p>
+                        </div>
+                        <div class="sermon-buttons">
+                            <button type="button"> <i class="fas fa-play"></i> WATCH NOW</button>
+                            <button type="button"> <i class="fas fa-download"></i> DOWNLOAD</button>
+                        </div>
+                    </div>
+                    <!--====== NO 2 ======-->
+                    <div class="sermon-item">
+                        <div class="sermon-image">
+                            <i class="fas fa-play"></i>
+                        </div>
+                        <div class="date-time">
+                            <p> <i class="fas fa-calendar"></i> Oct 15, 2023</p>
+                            <p> <i class="fas fa-clock"></i> 30:22 min</p>
+                        </div>
+                        <div class="sermon-title">
+                            <h3>Finding Hope in Difficult Times</h3>
+                            <p>Discover how to find hope and strength in the midst of life's challenges through the
+                                power of
+                                faith.</p>
+                        </div>
+                        <div class="sermon-buttons">
+                            <button type="button"> <i class="fas fa-play"></i> WATCH NOW</button>
+                            <button type="button"> <i class="fas fa-download"></i> DOWNLOAD</button>
+                        </div>
+                    </div>
+                    <!--====== NO 3 ======-->
+                    <div class="sermon-item">
+                        <div class="sermon-image">
+                            <i class="fas fa-play"></i>
+                        </div>
+                        <div class="date-time">
+                            <p> <i class="fas fa-calendar"></i> Oct 15, 2023</p>
+                            <p> <i class="fas fa-clock"></i> 30:22 min</p>
+                        </div>
+                        <div class="sermon-title">
+                            <h3>Finding Hope in Difficult Times</h3>
+                            <p>Discover how to find hope and strength in the midst of life's challenges through the
+                                power of
+                                faith.</p>
+                        </div>
+                        <div class="sermon-buttons">
+                            <button type="button"> <i class="fas fa-play"></i> WATCH NOW</button>
+                            <button type="button"> <i class="fas fa-download"></i> DOWNLOAD</button>
+                        </div>
+                    </div>
+                    <!--====== NO 4 ======-->
+                    <div class="sermon-item">
+                        <div class="sermon-image">
+                            <i class="fas fa-play"></i>
+                        </div>
+                        <div class="date-time">
+                            <p> <i class="fas fa-calendar"></i> Oct 15, 2023</p> /
+                            <p> <i class="fas fa-clock"></i> 30:22 min</p>
+                        </div>
+                        <div class="sermon-title">
+                            <h3>Finding Hope in Difficult Times</h3>
+                            <p>Discover how to find hope and strength in the midst of life's challenges through the
+                                power of
+                                faith.</p>
+                        </div>
+                        <div class="sermon-buttons">
+                            <button type="button"> <i class="fas fa-play"></i> WATCH NOW</button>
+                            <button type="button"> <i class="fas fa-download"></i> DOWNLOAD</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!--======== SERMON AUDIO MESSAGES ==========-->
+            <!--====== NO 1 ======-->
+            <section class="mypage" id="audio">
+                <div class="sermon-audio-grid">
+                    <div class="sermon-item">
+                        <div class="sermon-image">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <div class="date-time">
+                            <p> <i class="fas fa-calendar"></i> Oct 15, 2023</p>
+                            <p> <i class="fas fa-clock"></i> 30:22 min</p>
+                        </div>
+                        <div class="sermon-title">
+                            <h3>Finding Hope in Difficult Times</h3>
+                            <p>Discover how to find hope and strength in the midst of life's challenges through the
+                                power of
+                                faith.</p>
+                        </div>
+                        <div class="sermon-buttons">
+                            <button type="button"> <i class="fas fa-play"></i> LISTEN NOW</button>
+                            <button type="button"> <i class="fas fa-download"></i> DOWNLOAD</button>
+                        </div>
+                    </div>
+                    <!--====== NO 2 ======-->
+                    <div class="sermon-item">
+                        <div class="sermon-image">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <div class="date-time">
+                            <p> <i class="fas fa-calendar"></i> Oct 15, 2023</p>
+                            <p> <i class="fas fa-clock"></i> 30:22 min</p>
+                        </div>
+                        <div class="sermon-title">
+                            <h3>Finding Hope in Difficult Times</h3>
+                            <p>Discover how to find hope and strength in the midst of life's challenges through the
+                                power of
+                                faith.</p>
+                        </div>
+                        <div class="sermon-buttons">
+                            <button type="button"> <i class="fas fa-play"></i> LISTEN NOW</button>
+                            <button type="button"> <i class="fas fa-download"></i> DOWNLOAD</button>
+                        </div>
+                    </div>
+                    <!--====== NO 3 ======-->
+                    <div class="sermon-item">
+                        <div class="sermon-image">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <div class="date-time">
+                            <p> <i class="fas fa-calendar"></i> Oct 15, 2023</p>
+                            <p> <i class="fas fa-clock"></i> 30:22 min</p>
+                        </div>
+                        <div class="sermon-title">
+                            <h3>Finding Hope in Difficult Times</h3>
+                            <p>Discover how to find hope and strength in the midst of life's challenges through the
+                                power of
+                                faith.</p>
+                        </div>
+                        <div class="sermon-buttons">
+                            <button type="button"> <i class="fas fa-play"></i> LISTEN NOW</button>
+                            <button type="button"> <i class="fas fa-download"></i> DOWNLOAD</button>
+                        </div>
+                    </div>
+                    <!--====== NO 4 ======-->
+                    <div class="sermon-item">
+                        <div class="sermon-image">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <div class="date-time">
+                            <p> <i class="fas fa-calendar"></i> Oct 15, 2023</p>
+                            <p> <i class="fas fa-clock"></i> 30:22 min</p>
+                        </div>
+                        <div class="sermon-title">
+                            <h3>Finding Hope in Difficult Times</h3>
+                            <p>Discover how to find hope and strength in the midst of life's challenges through the
+                                power of
+                                faith.</p>
+                        </div>
+                        <div class="sermon-buttons">
+                            <button type="button"> <i class="fas fa-play"></i> LISTEN NOW</button>
+                            <button type="button"> <i class="fas fa-download"></i> DOWNLOAD</button>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+            <!--======== SERMON BIBLE STUDY NOTES ==========-->
+            <!--====== NO 1 ======-->
+            <section class="mypage" id="book">
+                <div class="sermon-note-grid">
+                    <div class="sermon-item">
+                        <div class="sermon-image">
+                            <i class="fas fa-file-pdf"></i>
+                        </div>
+                        <div class="date-time">
+                            <p> <i class="fas fa-calendar"></i> Oct 15, 2023</p>
+                            <p> <i class="fas fa-clock"></i> 30:22 min</p>
+                        </div>
+                        <div class="sermon-title">
+                            <h3>Finding Hope in Difficult Times</h3>
+                            <p>Discover how to find hope and strength in the midst of life's challenges through the
+                                power of
+                                faith.</p>
+                        </div>
+                        <div class="sermon-buttons">
+                            <button type="button"> <i class="fas fa-download"></i> DOWNLOAD NOTES</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+        <!--========== EVENT SECTION =========-->
+        <section class="event-section" id="event">
+            <div class="upcoming-event-time">
+                <div class="days-content">
+                    <p class="subtitle">COMING UP NEXT</p>
+                    <h3>Ordination Thanksgiving Service</h3>
+                    <span style="display: inline-block;" class="line-border"></span>
+                    <p>Join us for a glorious celebration of god faithfulness --- June 1, 2026</p>
+                </div>
+                <div class="days-item">
+                    <div class="counting-days"> <span>00</span> <span>DAYS</span></div>
+                    <div class="counting-days"> <span>00</span> <span>HOURS</span> </div>
+                    <div class="counting-days"> <span>00</span> <span>MINUTES</span></div>
+                    <div class="counting-days"> <span>00</span> <span>SECONDS</span></div>
+                </div>
+                <div class="date-display">
+                    <span> MONDAY </span> <span> JUN 1, 2026 </span><span> NIGERIA/DELTA STATE</span>
+                </div>
+            </div>
+            <div class="event-grid-display">
+                <div class="event-grid">
+                    <div class="event-date-box">
+                        <div class="event-date">
+                            <h3>June</h3>
+                            <p>20</p>
+                        </div>
+                        <div class="event-details">
+                            <span class="event-title">THANKSGIVING</span>
+                            <h3> All Ordained Minister Thanksgiving</h3>
+                            <p>Join us for a day of service as we give back to our community through various outreach
+                                projects
+                                and
+                                activities.</p>
+                            <div class="event-buttons">
+                                <span> <i class="fas fa-clock"></i> 7:00 Am </span>
+                                <span> <i class="fas fa-location-dot"></i> Church Premises</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!--======= ANOTHER DISPLAY -->
+                    <div class="event-date-box">
+                        <div class="event-date">
+                            <h3>June</h3>
+                            <p>20</p>
+                        </div>
+                        <div class="event-details">
+                            <span class="event-title">THANKSGIVING</span>
+                            <h3> All Ordained Minister Thanksgiving</h3>
+                            <p>Join us for a day of service as we give back to our community through various outreach
+                                projects
+                                and
+                                activities.</p>
+                            <div class="event-buttons">
+                                <span> <i class="fas fa-clock"></i> 7:00 Am </span>
+                                <span> <i class="fas fa-location-dot"></i> Church Premises</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="event-date-box">
+                        <div class="event-date">
+                            <h3>June</h3>
+                            <p>20</p>
+                        </div>
+                        <div class="event-details">
+                            <span class="event-title">THANKSGIVING</span>
+                            <h3> All Ordained Minister Thanksgiving</h3>
+                            <p>Join us for a day of service as we give back to our community through various outreach
+                                projects
+                                and
+                                activities.</p>
+                            <div class="event-buttons">
+                                <span> <i class="fas fa-clock"></i> 7:00 Am </span>
+                                <span> <i class="fas fa-location-dot"></i> Church Premises</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--== THE REST EVENTS ACTIVITIES IS COMING SOON.... DEV COMMENT==-->
+                <!--===== EVENT CALENDER-->
+                <div class="event-calendar">
+                    <div class="day-title"> <i class="fas fa-calendar"></i> <span> Weekly Activities </span> </div>
+                    <div class="day-activities">
+                        <div class="days-calendar"> SUN </div>
+                        <div class="meetings"> <span>Sunday service</span> <span>8:00 AM - 12:00 PM</span> </div>
+                    </div>
+                    <div class="day-activities">
+                        <div class="days-calendar">SAT</div>
+                        <div class="meetings"> <span>Prayer Meeting</span> <span>6:00 PM - 7:00 PM</span> </div>
+                    </div>
+                    <div class="day-activities">
+                        <div class="days-calendar">MON</div>
+                        <div class="meetings"> <span>Fasting & Prayer</span> <span>9:00 AM - 12:00 PM</span> </div>
+                    </div>
+                    <div class="day-activities">
+                        <div class="days-calendar">TUE</div>
+                        <div class="meetings"> <span>Bible Study</span> <span>6:00 PM - 7:00 PM</span> </div>
+                    </div>
+                    <div class="day-activities">
+                        <div class="days-calendar">WED</div>
+                        <div class="meetings"> <span>Midweek Service</span> <span>6:00 PM - 7:00 PM</span> </div>
+                    </div>
+                    <div class="day-activities">
+                        <div class="days-calendar">THU</div>
+                        <div class="meetings"> <span>Youth Fellowship</span> <span>6:00 PM - 7:00 PM</span> </div>
+                    </div>
+                    <div class="day-activities">
+                        <div class="days-calendar">FRI</div>
+                        <div class="meetings"> <span>Choir Practice</span> <span>6:00 PM - 7:00 PM</span> </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <!--========= MEMBERSHIP SECTION =========-->
+        <section class="membership-section" id="membership">
+            <div class="membership-box">
+                <div class="membership-overlay">
+                    <p class="subtitle"> FIND YOUR PLACE</p>
+                    <h2> Church Membership</h2>
+                    <span style="display: inline-block;" class="line-border"></span>
+                    <!--=== HERE IS LIKE A HERO SECTION ====-->
+                    <p class="subtitle"></p>
+                    <h3 style="color: #ffffff;">Join our community of believers and grow in your faith!</h3>
+                    <button type="button">Become a Member</button>
+                </div>
+            </div>
+            <div class="membership-button-display">
+                <button type="button">Previous <i class="fas fa-arrow-left"></i></button>
+                <button type="button">Next <i class="fas fa-arrow-right"></i></button>
+            </div>
+            <div class="membership-grid">
+                <!--=========MEMBERSHIP INFO 1 ===== MEDIA TEAM ====-->
+                <div class="membership-content">
+                    <p class="subtitle">GET INVOLVED</p>
+                    <h2>Media Team Page</h2>
+                    <span class="line-border"></span>
+                    <p>Join our media team and help us share the message of God with the world.</p>
+                    <div class="membership-img"> <img src="59414.jpg" alt="Media-team">
+                        <div class="img-overlayE"></div>
+                    </div>
+                    <div class="membership-content-text">
+                        <h3>Media Team</h3>
+                        <p>Our media team is responsible for creating and managing all of our church's digital content,
+                            including
+                            videos, social media posts, and website updates. They play a crucial role in helping us
+                            share the
+                            message of God with the world and connect with our congregation online. If you have a
+                            passion for
+                            media and want to use your skills to serve the church, we invite you to join our media team
+                            and be a
+                            part of this exciting ministry.</p>
+                    </div>
+                    <div class="membership-leader"> <i class="fas fa-user"></i> <span>Lead by: Peter Ebiniyi</span>
+                    </div>
+                    <div class="membership-group"> <i class="fas fa-cross"></i> <span>Join Group</span> </div>
+                </div>
+            </div>
+            <div class="membership-grid">
+                <!--=========MEMBERSHIP INFO 2 ===== CHERUBIM GROUP ====-->
+                <div class="membership-content">
+                    <p class="subtitle">GET INVOLVED</p>
+                    <h2>Media Team Page</h2>
+                    <span class="line-border"></span>
+                    <p>Join our media team and help us share the message of God with the world.</p>
+                    <div class="membership-img"> <img src="59414.jpg" alt="Media-team">
+                        <div class="img-overlayE"></div>
+                    </div>
+                    <div class="membership-content-text">
+                        <h3>Media Team</h3>
+                        <p>Our media team is responsible for creating and managing all of our church's digital content,
+                            including
+                            videos, social media posts, and website updates. They play a crucial role in helping us
+                            share the
+                            message of God with the world and connect with our congregation online. If you have a
+                            passion for
+                            media and want to use your skills to serve the church, we invite you to join our media team
+                            and be a
+                            part of this exciting ministry.</p>
+                    </div>
+                    <div class="membership-leader"> <i class="fas fa-user"></i> <span>Lead by: Peter Ebiniyi</span>
+                    </div>
+                    <div class="membership-group"> <i class="fas fa-cross"></i> <span>Join Group</span> </div>
+                </div>
+            </div>
+            <div class="membership-grid">
+                <!--=========MEMBERSHIP INFO 3 ===== YOUTH (OGO-ZION) =====-->
+                <div class="membership-content">
+                    <p class="subtitle">GET INVOLVED</p>
+                    <h2>Media Team Page</h2>
+                    <span class="line-border"></span>
+                    <p>Join our media team and help us share the message of God with the world.</p>
+                    <div class="membership-img"> <img src="59414.jpg" alt="Media-team">
+                        <div class="img-overlayE"></div>
+                    </div>
+                    <div class="membership-content-text">
+                        <h3>Media Team</h3>
+                        <p>Our media team is responsible for creating and managing all of our church's digital content,
+                            including
+                            videos, social media posts, and website updates. They play a crucial role in helping us
+                            share the
+                            message of God with the world and connect with our congregation online. If you have a
+                            passion for
+                            media and want to use your skills to serve the church, we invite you to join our media team
+                            and be a
+                            part of this exciting ministry.</p>
+                    </div>
+                    <div class="membership-leader"> <i class="fas fa-user"></i> <span>Lead by: Peter Ebiniyi</span>
+                    </div>
+                    <div class="membership-group"> <i class="fas fa-cross"></i> <span>Join Group</span> </div>
+                </div>
+            </div>
+        </section>
+        <!--========== LIVE STREAMING SECTION =========-->
+        <section class="live-section" id="live">
+            <p class="subtitle">JOIN US LIVE</p>
+            <h2>Live Streaming</h2>
+            <span class="line-border"></span>
+            <div class="live-streaming-grid">
+                <!--========= LIVE STREAMING CAMERA =========-->
+                <div class="live-streaming">
+                    <div class="live-video">
+                        <div class="youtube-livestream">
+                            <iframe width="100%" height="500"
+                                src="https://www.youtube.com/embed/live_stream?channel=UCYDp33jZJ7f_DWqqAeC8Shg"
+                                frameborder="0" allowfullscreen>
+                            </iframe>
+                        </div>
+                        <a href="church-donation.html">
+                            <div class="streaming-youtube">
+                                <i class="fab fa-youtube"></i>
+                                <h3>WATCH ON YOUTUBE</h3>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="live-streaming-bottom-grid">
+                    <!--========= LIVE STREAMING INFO 1 =========-->
+                    <div class="live-streaming-container">
+                        <h3>Next Service</h3>
+                        <h5>Sunday Morning Service 10:00 AM</h5>
+                        <div class="weekly-reminder">
+                            <div>
+                                <h3>00</h3>
+                                <p>Days</p>
+                            </div>
+                            <div>
+                                <h3>00</h3>
+                                <p>Hours</p>
+                            </div>
+                            <div>
+                                <h3>00</h3>
+                                <p>Minutes</p>
+                            </div>
+                            <div>
+                                <h3>00</h3>
+                                <p>Seconds</p>
+                            </div>
+                        </div>
+                        <div class="set-reminder">
+                            <i class="fas fa-bell"></i>
+                            <p>Set Reminder</p>
+                        </div>
+                    </div>
+                    <!--========= LIVE STREAMING INFO 2 =========-->
+                    <div class="live-streaming-container">
+                        <h3>Stream Information</h3>
+                        <div class="streaming-info">
+                            <div class="streaming-info-1">
+                                <div>
+                                    <i class="fas fa-user"></i>
+                                    <span>Online Viewers</span>
+                                </div>
+                                <span style="font-weight: bold; letter-spacing: 1px;">00,00</span>
+                            </div>
+                            <div class="streaming-info-1">
+                                <div>
+                                    <i class="fab fa-facebook"></i>
+                                    <span>FaceBook</span>
+                                </div>
+                                <span>Live</span>
+                            </div>
+                            <div class="streaming-info-1">
+                                <div>
+                                    <i class="fab fa-tiktok"></i>
+                                    <span>TikTok</span>
+                                </div>
+                                <span>Live</span>
+                            </div>
+                            <div class="streaming-info-1">
+                                <div>
+                                    <i class="fas fa-clock"></i>
+                                    <span>Duration</span>
+                                </div>
+                                <span style="font-weight: bold; letter-spacing: 1px;">00:00:00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--========= DONATION SECTION =========-->
+        <section class="donation-section" id="donation">
+            <p class="subtitle">GIVE YOUR BEST</p>
+            <h2>Support Our Ministry</h2>
+            <span class="line-border"></span>
+            <p>Your generous donations help us continue our mission to spread the love of Christ and serve our
+                community. Every contribution, big or small, makes a difference in the lives of those we reach.
+                Thank you for your support!</p>
+
+            <div class="donate-grid">
+                <div class="donation-currency">
+                    <h3>Currency</h3>
+                    <button type="button" class="currency-btn"> <span class="sym">&#36;</span> USD</button>
+                    <button type="button" class="currency-btn"> <span class="sym">&#8364;</span> EUR</button>
+                    <button type="button" class="currency-btn"> <span class="sym">&#163;</span> GBP</button>
+                    <button type="button" class="currency-btn"> <span class="sym">&#8358;</span> NGN</button>
+                    <button type="button" class="currency-btn"> <span class="sym">C&#36;</span> CAD</button>
+                    <button type="button" class="currency-btn"> <span class="sym">A&#36;</span> AUD</button>
+
+                </div>
+                <div class="gift-container">
+                    <div class="gift-number-con">
+                        <span class="gift-number">1</span>
+                        <h3>Gift Type</h3>
+                    </div>
+                    <div class="gift-currency">
+                        <span class="gift-type">One-Time</span>
+                        <span class="gift-type">Weekly</span>
+                        <span class="gift-type">Monthly</span>
+                        <span class="gift-type">Annual</span>
+                    </div>
+                    <div class="currency-amount">
+                        <div> <span class="sym-amount"> &#8358;1000</span> <span class="amount-purpose">Seed</span>
+                        </div>
+                        <div> <span class="sym-amount"> &#8358;3000</span> <span class="amount-purpose">Offering</span>
+                        </div>
+                        <div> <span class="sym-amount"> &#8358;6000</span> <span class="amount-purpose">Tithe</span>
+                        </div>
+                        <div> <span class="sym-amount"> &#8358;10,000</span> <span class="amount-purpose">General</span>
+                        </div>
+                        <div> <span class="sym-amount"> &#8358;20,000</span> <span class="amount-purpose">Special</span>
+                        </div>
+                    </div>
+                    <div class="input-currency">
+                        <span id="display-sym">&#36;</span>
+                        <input type="number" name="currencyAmount" id="currencyAmount"
+                            placeholder="Enter Custom Amount">
+                    </div>
+                    <p class="gift-title">DESIGNATE YOUR GIFT</p>
+                    <div class="select-gift">
+                        <select name="selectGift" id="selectGift">
+                            <option value="General fund &dash; Where Most Needed">General Fund &dash; Where Most Needed
+                            </option>
+                            <option value="Building &amp; Facilities">Building &amp; Facilities</option>
+                            <option value="Pastoral Care">Pastoral Care</option>
+                            <option value="Mission &amp; Outreach">Missions &amp; Outreach</option>
+                            <option value="Material Support">Material Support</option>
+                            <option value="Church Maintenance">Church Maintenance</option>
+                            <option value="Others">Others</option>
+                        </select>
+                    </div>
+                </div>
+                <!--====== DONATION PAYMENT METHOD ======= -->
+                <div class="donation-payment">
+                    <div style="padding-left: 2rem;" class="payment-method-title"> <span class="gift-number">2</span>
+                        <h3>Payment Method</h3>
+                    </div>
+                    <!--======== FIRST PAYMENT METHOD ========-->
+                    <div class="payment-type-title">
+                        <button class="donation-payment-header active" data-tab="card"> <i class="fas fa-credit-card">
+                            </i>
+                            <span>Card
+                                Payment</span>
+                        </button>
+                        <button class="donation-payment-header" data-tab="bank"> <i class="fas fa-bank"></i> <span>Bank
+                                Transfer</span>
+                        </button>
+                        <button class="donation-payment-header" data-tab="mobile"> <i class="fas fa-mobile-alt"></i>
+                            <span>Mobile
+                                Money</span>
+                        </button>
+                    </div>
+                    <div class="donation-payment-method active" id="card">
+
+                        <div class="card-type-box">
+                            <button type="button" class="card-type">VISA</button>
+                            <button type="button" class="card-type">MC</button>
+                            <button type="button" class="card-type">VERVE</button>
+                            <button type="button" class="card-type">MAC</button>
+                        </div>
+                        <div class="payment-details-box">
+                            <div class="card-group"> <label class="label-input" for="cardName">NAME ON
+                                    CARD</label><input class="input-field" type="text" id="cardName" name="cardName"
+                                    placeholder="Bawo Adam">
+                            </div>
+                            <div class="card-group"><label class="label-input" for="cardNumber">CARD NUMBER</label>
+                                <input class="input-field" type="text" id="cardNumber" name="cardNumber"
+                                    placeholder="0000 0000 0000 0000" />
+                                <span class="card-icon">CARD</span>
+                            </div>
+                            <div class="date-box">
+                                <div class="card-group"> <label class="label-input" for="cardExpiry">CARD EXPIRY
+                                        DATE</label> <input class="input-field" type="text" id="cardExpiry"
+                                        name="cardExpiry" placeholder="MM/YY" />
+                                </div>
+                                <div class="card-group"><label class="label-input" for="cvcNumber">CVC</label> <input
+                                        class="input-field" type="text" id="cvcNumber" name="cvcNumber"
+                                        placeholder="..." /> </div>
+                            </div>
+                            <!--====== YOUR INFORMATION ======-->
+                            <div class="your-information">
+                                <h3>Your Information</h3>
+                                <div class="input-information">
+                                    <div class="names-box">
+                                        <div class="first-name"> <label class="label-input" for="firstName">FIRST
+                                                NAME</label><input class="input-field" type="text" id="firstName"
+                                                name="firstName" placeholder="Bawo">
+                                        </div>
+                                        <div class="last-name"> <label class="label-input" for="lastName">LAST
+                                                NAME</label>
+                                            <input class="input-field" type="text" id="lastName" name="lastName"
+                                                placeholder="Adam">
+                                        </div>
+                                    </div>
+                                    <div class="email-address"> <label class="label-input" for="email">EMAIL
+                                            ADDRESS</label>
+                                        <input class="input-field" type="email" id="email" name="email"
+                                            placeholder="example@email.com">
+
+                                    </div>
+                                    <div class="phone-number"> <label class="label-input" for="phoneNumber">PHONE
+                                            NUMBER</label>
+                                        <input class="input-field" type="tel" name="phoneNumber" id="phoneNumber"
+                                            placeholder="+234 000 000 0000">
+                                    </div>
+                                    <div class="card-sumit-btn">
+                                        <button type="submit"> <i class="fas fa-lock"></i> Give Securely</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--======== SECOND PAYMENT INFORMATION=====-->
+                    <div class="donation-payment-method" id="bank">
+
+                        <div class="bank-tranfer-titles">
+                            <p> <strong>How It Works:</strong> Transfer your gift directly to our church account below.
+                                Use
+                                your name as the payment reference so we can acknowledge your giving. Transfers are
+                                typically confirmed within 1–2 business days.</p>
+                        </div>
+                        <div class="account-number-details">
+                            <div class="bank-transfer"> <span>BANK NAME</span> <span>First Bank</span></div>
+                            <div class="bank-transfer"> <span>ACCOUNT NUMBER</span> <span>1234567890 <i
+                                        class="fa-solid fa-copy"></i></span></div>
+                            <div class="bank-transfer"> <span>SWIFT / BIC</span> <span>FNBKUS33 <i
+                                        class="fas fa-copy"></i></span></div>
+                            <div class="bank-transfer"> <span>ACCOUNT TYPE</span> <span>Current</span></div>
+                            <div class="bank-transfer"> <span>ACCOUNT NAME</span> <span>Glory Of Zion Church</span>
+                            </div>
+                            <div class="bank-transfer"> <span>IBAN (INTERNATIONAL)</span> <span>NG001234567890 <i
+                                        class="fas fa-copy"></i></span></div>
+                        </div>
+                        <!--PERSONAL INFORMATION 2-->
+                        <div class="bank-transfer-info">
+                            <h3>Personal information</h3>
+                            <div class="info-name">
+                                <div class="first-name"> <label class="label-input" for="firstName">FIRST NAME</label>
+                                    <input class="input-field" type="text" name="firstName" id="firstName"
+                                        placeholder="John">
+                                </div>
+                                <div class="last-name"> <label class="label-input" for="lastName">LAST NAME</label>
+                                    <input class="input-field" type="text" name="lastName" id="lastName"
+                                        placeholder="Doe">
+
+                                </div>
+                            </div>
+                            <div class="p-details">
+                                <label class="label-input" for="email">EMAIL</label> <input class="input-field"
+                                    type="email" name="email" id="email" placeholder="example@gmail.com">
+                            </div>
+                            <div style="margin-top: 1.1rem;" class="p-detials">
+                                <label class="label-input" for="phoneNumber">Payment Reference / Description
+                                    Used</label>
+                                <input class="input-field" type="tel" name="phoneNumber" id="phoneNumber"
+                                    placeholder="e.g Joe cook - Tithe october">
+
+                            </div>
+                            <div class="card-sumit-btn">
+                                <button type="submit"> <i class="fas fa-lock"></i> Confirm Transfer </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!--======== THIRD PAYMENT INFORMATION ======-->
+
+                    <div class="donation-payment-method" id="mobile">
+                        <div class="bank-tranfer-titles">
+                            <p><strong>Mobile Money:</strong> Send your gift to the number below via M-Pesa, Airtel
+                                Money,
+                                MTN Mobile Money, or any supported network. Use your full name as the reference.</p>
+                        </div>
+                        <div class="account-number-details">
+                            <div class="bank-transfer"><span>REGISTERED NAME</span> <span>Glory Of Zion Church</span>
+                            </div>
+                            <div class="bank-transfer"><span>PHONE NUMBER / MTN</span> <span>+234 000 000 0000 <i
+                                        class="fas fa-copy"></i></span></div>
+                            <div class="bank-transfer"><span>PAYBILL NUMBER</span> <span>12345 <i
+                                        class="fas fa-copy"></i></span></div>
+                            <div class="bank-transfer"><span>YOUR FULL NAME</span> <span>Your Full Name</span></div>
+                        </div>
+                        <div class="mobile-money-info">
+                            <h3>Personal information</h3>
+                            <div class="info-name">
+                                <div class="first-name"> <label class="label-input" for="firstName">FIRST
+                                        NAME</label><input class="input-field" type="text" id="firstName"
+                                        name="firstName" placeholder="John">
+
+                                </div>
+                                <div class="second-name"> <label class="label-input" for="lastName">LAST
+                                        NAME</label><input class="input-field" type="text" name="lastName" id="lastName"
+                                        placeholder="Doe">
+
+                                </div>
+                            </div>
+                            <div class="phone-number"> <label class="label-input" for="phoneNumber">PHONE
+                                    NUMBER</label><input class="input-field" type="text" name="phoneNumber"
+                                    id="phoneNumber" placeholder="+234 000 000 0000"> </div>
+                            <div class="card-sumit-btn"><button type="submit"> <i class="fas fa-lock"></i> Send Gift
+                                </button></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--====== CONTACT SECTION ========-->
+        <section class="contact-section" id="contact">
+            <p class="subtitle"> Reach Out</p>
+            <h2>CONTACT US TODAY</h2>
+            <span class="line-border"></span>
+            <div class="contact-grid">
+                <div class="contact-container">
+                    <div class="contact-box">
+                        <div class="contact-icon"><i class="fas fa-location"></i></div>
+                        <div class="contact-content">
+                            <p>PHYSICAL ADDRESS</p>
+                            <p> 37, Mission Road, By Ogodo Road Junction, Sapele, Delta State, Nigeria</p>
+
+                        </div>
+                    </div>
+                    <!--======== PHONE NUMBER ======-->
+                    <div class="contact-box">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div class="contact-content">
+                            <p>PHONE NUMBER</p>
+                            <p> +234 (0) 8052 0536 61</p>
+                            <p> +234 (0) 8149 9314 84</p>
+                        </div>
+                    </div>
+                    <!--======== EMAIL ADDRESS ========-->
+                    <div class="contact-box">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-content">
+                            <p>EMAIL ADDRESS</p>
+                            <p> gloryofzion@gmail.com</p>
+                            <p> gloryofzionjusticeareana@gmail.com</p>
+                        </div>
+                    </div>
+                    <!--====== OFFICE TIME =========-->
+                    <div class="contact-box">
+                        <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                        <div class="contact-content">
+                            <p>OFFICE TIME</p>
+                            <p> Monday - Friday: 9:00 AM - 12:00 PM</p>
+                            <p> Sunday: 8:00 AM - 12:00 PM</p>
+                        </div>
+                    </div>
+                    <!--======== GOGGLE ADDRESS MAP-->
+                    <div class="goggle-map">
+                        <iframe class="gmap_iframe" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"
+                            src="https://maps.google.com/maps?width=600&amp;height=400&amp;hl=en&amp;q=37 mission road by ogodo road sapele delta state Nigeria&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"></iframe><a
+                            href="https://embed-googlemap.com"></a>
+                    </div>
+                </div>
+                <div class="contact-container">
+                    <!--======= FORM FOR MESSAGE ===========-->
+                    <form action="">
+                        <h3>Send Message</h3>
+                        <div class="send-message-row">
+                            <div class="form-group"><label class="label-input" for="fullName">FULL NAME *</label> <input
+                                    class="input-field" type="text" name="fullName" id="fullName"
+                                    placeholder="John Doe">
+                            </div>
+                            <div class="form-group"><label class="label-input" for="contactEmail">EMAIL *</label> <input
+                                    class="input-field" type="email" id="contactEmail" name="contactEmail"
+                                    placeholder="Example@gmail.com">
+                            </div>
+                        </div>
+                        <div class="send-message-row">
+                            <div class="form-group"><label class="label-input" for="telephone">PHONE NUMBER
+                                    *</label><input class="input-field" type="tel" name="telephone" id="telephone"
+                                    placeholder="+234 0000 0000 00"></div>
+                            <div class="form-group">
+                                <label class="label-input" for="prayerRequest"> SUBJECT *</label>
+                                <select class="input-field" name="PrayerRequest" id="prayerRequest">
+                                    <option value="Select a subject">Select a subject...</option>
+                                    <option value="General Inquiry">General Inquiry</option>
+                                    <option value="Prayer Request">Prayer Request</option>
+                                    <option value="Membership">Membership</option>
+                                    <option value="Counselling">Counselling</option>
+                                    <option value="Partnership">Partnership</option>
+                                    <option value="Others">Others</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="send-message"> <label class="label-input" for="prayerDetails"> MESSAGE * <span
+                                    id="count">0</span> /
+                                <span>500</span></label><textarea style="color: var(--white-color);"
+                                class="input-message" name="prayerDetails" id="prayerDetails"
+                                placeholder="Write your message here...."></textarea></div>
+                        <div class="send-message-btn">
+                            <button type="submit">Send Message <i class="fas fa-paper-plane"></i></button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <footer>
+            <div class="footer-grid">
+                <div class="footer-content">
+                    <div class="footer-header">
+                        <img src="glory-of-zion.png" alt="logo" title="logo">
+                        <h2>Glory Of Zion Justice Arena Church</h2>
+                    </div>
+                    <p class="paragrah">A Spirit-filled community in Delta State, Nigeria, committed to worship,
+                        discipleship, and global
+                        missions since
+                        1999</p>
+                    <div class="icons">
+                        <a href="#" class="social-link" title="Facebook"> <i class="fab fa-facebook"></i> </a>
+                        <a href="#" class="social-link" title="Tiktok"> <i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="social-link" title="Youtube"> <i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link" title="Whatsapp"> <i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="social-link" title="Phone/call"> <i class="fas fa-phone"></i></a>
+                        <a href="#" class="social-link" title="Email"> <i class="fas fa-envelope"></i></a>
+
+                    </div>
+                </div>
+                <div class="footer-content">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li> <a href="#home"> Home</a> </li>
+                        <li> <a href="#about"> About</a></li>
+                        <li> <a href="#sermon"> Sermons</a></li>
+                        <li> <a href="#event"> Events</a></li>
+                        <li> <a href="#membership"> Membership</a></li>
+                        <li> <a href="#donation"> Donations</a></li>
+                        <li> <a href="#live"> Live</a></li>
+                        <li> <a href="#contact"> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-content">
+                    <h3>Ministries</h3>
+                    <div class="footer-ministry">
+                        <p>Media Group</p>
+                        <p>Cherubim Group</p>
+                        <p> Youth Group</p>
+                        <p>Martha Group</p>
+                        <p>Mary Group</p>
+                        <p>Mother-in-Israel Group</p>
+                    </div>
+                </div>
+                <div class="footer-content">
+                    <h3>Contact</h3>
+                    <div class="footer-contact">
+                        <p>37, Mission Road, By Ogodo Road Junction, Sapele, Delta State, Nigeria</p>
+                        <p>+234 (0) 7065 8765 76</p>
+                        <p>gloryofzion@gmail.com</p>
+                        <p>Service Time</p>
+                        <p> Monday - Friday: 9:00 AM - 12:00 PM</p>
+                        <p> Sunday: 8:00 AM - 12:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Glory of Zion Justice Arena Church.All right reserved.</p>
+                <p style="color: var(--accent);"> <span>Policy</span> |<span>Terms of Use</span>| <span>Give
+                        Online</span>
+                </p>
+            </div>
+        </footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
