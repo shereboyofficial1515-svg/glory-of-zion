@@ -2123,7 +2123,7 @@ footer{
 .info-name,
 .account-number-details{
     grid-template-columns:1fr;
-    padding: 0rem 1rem;
+    padding: 0rem 0.5rem;
 }
 .currency-amount{
     grid-template-columns: repeat(2, 1fr);
